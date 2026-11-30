@@ -1,5 +1,5 @@
 ---
-title: "Fuzzing과 Fuzzer - 퍼징의 개념 및 종류"
+title: "[블로그/기술문서/리서치] Fuzzing과 Fuzzer - 퍼징의 개념 및 종류"
 date: 2026-11-30
 categories:
   - Vulnerability Analysis
@@ -10,6 +10,8 @@ tags:
   - AFL++
   - Security
 ---
+
+# Fuzzing과 Fuzzer
 
 ## 1. Fuzzing
 
