@@ -16,8 +16,6 @@ last_modified_at: 2026-12-01
 
 ## Canvas LMS 해킹 사고
 
-![Canvas LMS 1차 및 2차 침해 발생 과정](/assets/images/canvas-lms-attack-flow.png)
-
 ### 1. 사고 개요
 
 | 2026.04.29 | Instructure에서 비인가 접근 탐지 및 조사 착수 |
@@ -35,6 +33,8 @@ last_modified_at: 2026-12-01
 이번 사고는 **XSS 취약점**으로 시작된 공격이 **높은 접근 권한 획득**과 **데이터 유출**로 이어졌으며 최초 사고 대응 이후에도 유사한 취약점을 통한 재침해가 발생하였다는 특징이 있다.
 
 ### 2. 사고 발생 과정
+
+![Canvas LMS 1차 및 2차 침해 발생 과정](/assets/images/canvas-lms-attack-flow.png)
 
 #### 최초 침해 - 4월 29일
 
