@@ -16,7 +16,7 @@ last_modified_at: 2026-12-01
 
 ## Canvas LMS 해킹 사고
 
-!Canvas LMS 1차 및 2차 침해 발생 과정
+![Canvas LMS 1차 및 2차 침해 발생 과정](/assets/images/canvas-lms-attack-flow.png)
 
 ### 1. 사고 개요
 
