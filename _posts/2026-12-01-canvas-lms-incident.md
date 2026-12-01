@@ -2,7 +2,7 @@
 title: "[블로그/기술문서/리서치] 최신 보안 사고 사례 분석 - Canvas LMS 해킹 사고"
 
 categories:
-  - 블로그/기술문서
+  - tech-docs
 
 tags:
   - Security Incident
